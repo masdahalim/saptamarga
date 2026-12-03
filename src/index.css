@@ -1,0 +1,53 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Oswald", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+}
+
+@layer base {
+  :root {
+    color-scheme: dark;
+  }
+
+  body {
+    font-family: var(--font-sans);
+    background-color: #111512;
+    color: #e8e6df;
+    margin: 0;
+    padding: 0;
+    overflow-x: hidden;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  .tabular-nums {
+    font-variant-numeric: tabular-nums;
+  }
+}
+
+/* Subtle tactical grid pattern for canvas surfaces */
+.bg-topo-grid {
+  background-image:
+    linear-gradient(to right, rgba(201, 154, 46, 0.04) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(201, 154, 46, 0.04) 1px, transparent 1px);
+  background-size: 32px 32px;
+}
+
+/* Custom scrollbar for dossier log */
+.dossier-scroll::-webkit-scrollbar {
+  width: 6px;
+}
+
+.dossier-scroll::-webkit-scrollbar-track {
+  background: rgba(26, 30, 27, 0.08);
+}
+
+.dossier-scroll::-webkit-scrollbar-thumb {
+  background: rgba(95, 107, 94, 0.45);
+  border-radius: 3px;
+}
+
+.dossier-scroll::-webkit-scrollbar-thumb:hover {
+  background: rgba(95, 107, 94, 0.7);
+}
